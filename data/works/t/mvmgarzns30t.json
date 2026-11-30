@@ -303,6 +303,25 @@
         "url": "https://www.fujitv.co.jp/pokapoka/index.html",
         "title": "ぽかぽか"
       }
+    },
+    {
+      "id": "mx2v8xvwkwon",
+      "author": "minto",
+      "loggedAt": "2026-11-30",
+      "rating": null,
+      "text": "- ももきゅんへの真顔対応、正解です",
+      "episode": null,
+      "episodeEnd": null,
+      "subtitle": "もうすぐ1000回でSPウィーク!指原莉乃と≠MEのホンネSP",
+      "program": {
+        "date": "2026-11-24",
+        "start": "11:47",
+        "url": "https://www.fujitv.co.jp/pokapoka/index.html",
+        "channel": "フジテレビ",
+        "end": "13:50",
+        "title": "ぽかぽか",
+        "source": "fuji"
+      }
     }
   ]
 }
