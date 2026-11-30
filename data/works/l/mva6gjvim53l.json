@@ -246,6 +246,25 @@
         "start": "07:05",
         "date": "2026-11-27"
       }
+    },
+    {
+      "id": "mx2i2gu7mfci",
+      "author": "minto",
+      "loggedAt": "2026-11-30",
+      "rating": null,
+      "text": "- CPTPP 3カ国が加盟交渉へ\n  - CPTPP 言いづらすぎるだろ\n- 金価格 「歴史的な下落」の背景\n  - これ本来「値段の方程式」だったやつなのかも。日経編集員の参加だし\n  - FOMO\n  - 去年から上がりすぎている中で警戒感がある中、中東情勢の混乱で売りが売りを呼ぶ状態になった",
+      "episode": null,
+      "episodeEnd": null,
+      "subtitle": "金価格「歴史的な下落」の背景",
+      "program": {
+        "date": "2026-11-30",
+        "start": "07:05",
+        "end": "08:00",
+        "url": "https://www.bs-tvtokyo.co.jp/mplusft/backnumber/202611/23593_202611300705.html",
+        "source": "bstvtokyo",
+        "title": "モープラFT",
+        "channel": "BSテレ東"
+      }
     }
   ]
 }
