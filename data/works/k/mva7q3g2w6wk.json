@@ -493,6 +493,25 @@
         "source": "tvtokyo",
         "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202611/14132_202611252200.html"
       }
+    },
+    {
+      "id": "mx5cob91litm",
+      "author": "minto",
+      "loggedAt": "2026-12-02",
+      "rating": null,
+      "text": "- 東京タワマンに下落の兆し 軟調な傾向 続く可能性\n- 内部告発で解雇に損害賠償も 公益通報者への報復対策強化\n- 韓国高齢兵士（シニアアーミー）\n  - 2023年に立ち上げられた、国防省から設立許可を受けた民間軍事組織\n  - 平均年齢 66歳、登録者 4000人\n  - レーザーを使ったり役割を決めたりなど訓練内容はサバゲーに近いっぽい。年3回実施\n  - 出生率の低下も設立背景に",
+      "episode": null,
+      "episodeEnd": null,
+      "subtitle": "【速報】金総書記「米中露会談は成功」中朝会談で評価▼報復解雇に刑事罰も",
+      "program": {
+        "title": "WBS",
+        "channel": "テレビ東京",
+        "start": "22:00",
+        "source": "tvtokyo",
+        "end": "22:58",
+        "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202612/14132_202612012200.html",
+        "date": "2026-12-01"
+      }
     }
   ]
 }

@@ -170,6 +170,25 @@
         "date": "2026-11-30",
         "channel": "テレビ東京"
       }
+    },
+    {
+      "id": "mx5c9m6fb7bb",
+      "author": "minto",
+      "loggedAt": "2026-12-02",
+      "rating": null,
+      "text": "- [EXPOマニア] エヌプラス2026\n  - 最先端の素材と技術\n  - 不織布で出来た吸音材\n    - [Otocell（オトセル）【パルプ系多孔質吸音材】](https://oji-kinocloth.com/otocell)\n\n",
+      "episode": null,
+      "episodeEnd": null,
+      "subtitle": "AI規制が日米成長率に及ぼす影響",
+      "program": {
+        "title": "Newsモーニングサテライト",
+        "source": "tvtokyo",
+        "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202612/14445_202612020545.html",
+        "date": "2026-12-02",
+        "channel": "テレビ東京",
+        "start": "05:45",
+        "end": "07:05"
+      }
     }
   ]
 }
