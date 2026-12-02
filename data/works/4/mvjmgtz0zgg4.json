@@ -113,6 +113,25 @@
         "url": "https://www.ntv.co.jp/program/detail/?programid=20262C1D",
         "channel": "日本テレビ"
       }
+    },
+    {
+      "id": "mx60wyza1ltx",
+      "author": "minto",
+      "loggedAt": "2026-12-02",
+      "rating": null,
+      "text": "",
+      "episode": null,
+      "episodeEnd": null,
+      "subtitle": "",
+      "program": {
+        "date": "2026-12-02",
+        "start": "01:35",
+        "source": "ntv",
+        "end": "02:05",
+        "title": "天は赤い河のほとり AnichU",
+        "channel": "日本テレビ",
+        "url": "https://www.ntv.co.jp/program/detail/?programid=20262CE8"
+      }
     }
   ]
 }
