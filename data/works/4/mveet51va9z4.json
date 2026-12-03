@@ -189,6 +189,25 @@
         "start": "05:45",
         "end": "07:05"
       }
+    },
+    {
+      "id": "mx6rjvprrsbd",
+      "author": "minto",
+      "loggedAt": "2026-12-03",
+      "rating": null,
+      "text": "- [大浜見聞録] 中小企業への脱炭素化支援 商工中金と三菱重工業がタッグ\n  - MACカーブなど自社で培ったノウハウを無償で提供\n  - プロパンガスを水素バナーに置き換えていく検証とか",
+      "episode": null,
+      "episodeEnd": null,
+      "subtitle": "2027年の新体制が直面するECBの政策環境",
+      "program": {
+        "title": "Newsモーニングサテライト",
+        "start": "05:45",
+        "source": "tvtokyo",
+        "channel": "テレビ東京",
+        "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202612/14445_202612030545.html",
+        "end": "07:05",
+        "date": "2026-12-03"
+      }
     }
   ]
 }

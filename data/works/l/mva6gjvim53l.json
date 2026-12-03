@@ -265,6 +265,25 @@
         "title": "モープラFT",
         "channel": "BSテレ東"
       }
+    },
+    {
+      "id": "mx6s8n6qm9gx",
+      "author": "minto",
+      "loggedAt": "2026-12-03",
+      "rating": null,
+      "text": "- AWS re:Invent 特集\n  - テックカズ、これまでも定期的に取材しているらしい。知らなかった",
+      "episode": null,
+      "episodeEnd": null,
+      "subtitle": "アマゾン開発者会議2026 テックカズ現地リポート",
+      "program": {
+        "url": "https://www.bs-tvtokyo.co.jp/mplusft/backnumber/202612/23593_202612030705.html",
+        "end": "08:00",
+        "date": "2026-12-03",
+        "start": "07:05",
+        "channel": "BSテレ東",
+        "source": "bstvtokyo",
+        "title": "モープラFT"
+      }
     }
   ]
 }
