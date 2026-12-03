@@ -512,6 +512,25 @@
         "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202612/14132_202612012200.html",
         "date": "2026-12-01"
       }
+    },
+    {
+      "id": "mx6tpbj21o3i",
+      "author": "minto",
+      "loggedAt": "2026-12-03",
+      "rating": null,
+      "text": "- 三菱地所のロボット導入事例\n  - 1週間近く前に別番組で見たような気がする\n- バナナの皮でトマトの鮮度を20日間保つ技術\n  - バナナの脂質がポイントらしい\n  - 捨てる皮の割合が大きいことも活用の利用\n- 運用資産420兆円 ヌビーン ビル・ハフマン CEO 来日インタビュー\n  - 日本株 年末年始の見通し\n  - 「サンタクロース・ラリー」は来る\n    - 米国株式市場において「12月の最終5営業日から翌年1月の最初の2営業日（計7営業日）にかけて株価が上昇しやすい」とされる経験則（アノマリー）のこと",
+      "episode": null,
+      "episodeEnd": null,
+      "subtitle": "米議会がフアン氏聴取...エヌビディアの行方は?",
+      "program": {
+        "date": "2026-12-02",
+        "title": "WBS",
+        "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202612/14132_202612022200.html",
+        "channel": "テレビ東京",
+        "end": "22:58",
+        "source": "tvtokyo",
+        "start": "22:00"
+      }
     }
   ]
 }
