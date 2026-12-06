@@ -377,6 +377,25 @@
         "title": "視る日経!ニュースNEXT",
         "source": "bstvtokyo"
       }
+    },
+    {
+      "id": "mxb5nefvfzex",
+      "author": "minto",
+      "loggedAt": "2026-12-06",
+      "rating": null,
+      "text": "- RSA暗号および格子暗号について解説している。さすがNEXT\n- SHA-0 の弱点実証（2004）から SHA-1 のそれ（2017）まで13年掛かっている例も紹介",
+      "episode": null,
+      "episodeEnd": null,
+      "subtitle": "脅かされる暗号技術...AIの進化で何が?",
+      "program": {
+        "channel": "BSテレ東",
+        "end": "22:00",
+        "title": "視る日経!ニュースNEXT",
+        "source": "bstvtokyo",
+        "url": "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/202612/22663_202612032100.html",
+        "date": "2026-12-03",
+        "start": "21:00"
+      }
     }
   ]
 }
