@@ -113,6 +113,25 @@
         "channel": "TOKYO MX",
         "source": "mx"
       }
+    },
+    {
+      "id": "mxbtk3xv4gfr",
+      "author": "minto",
+      "loggedAt": "2026-12-06",
+      "rating": null,
+      "text": "- ガストじゃなくて AUGUST",
+      "episode": 22,
+      "episodeEnd": null,
+      "subtitle": "その男、花山",
+      "program": {
+        "url": "https://s.mxtv.jp/bangumi/program.html?date=20261129&ch=1&hm=2330",
+        "source": "mx",
+        "channel": "TOKYO MX",
+        "start": "23:30",
+        "title": "刃牙道",
+        "date": "2026-11-29",
+        "end": "00:00"
+      }
     }
   ]
 }
