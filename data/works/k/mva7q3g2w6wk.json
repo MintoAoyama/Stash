@@ -531,6 +531,44 @@
         "source": "tvtokyo",
         "start": "22:00"
       }
+    },
+    {
+      "id": "mxcff19veyzh",
+      "author": "minto",
+      "loggedAt": "2026-12-07",
+      "rating": null,
+      "text": "- アキタフーズ 鮮たま 賞味期限 通常14日間のところ21日間と1.5倍持つ卵を発表\n  - 店頭に並ぶまで1週間掛かるところ、生産から配送まで一貫しているため2日間で完了するという仕組み\n  - キユーピー 炒飯用に1年間保存可能な冷凍卵「炒卵（チャーラン）」を来年3月までテスト販売\n- 税収格差\n  - EC事業が拡大し、購入者の所在地に関わらず東京に税収が集中する問題\n  - ふるさと納税の逆のイメージ、これは難しい",
+      "episode": null,
+      "episodeEnd": null,
+      "subtitle": "ビットコイン価格急落のワケ▼税収格差是正の訴えに小池都知事は?",
+      "program": {
+        "date": "2026-12-04",
+        "end": "23:58",
+        "source": "tvtokyo",
+        "start": "23:00",
+        "title": "WBS",
+        "channel": "テレビ東京",
+        "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202612/14132_202612042300.html"
+      }
+    },
+    {
+      "id": "mxcfwx36t7c7",
+      "author": "minto",
+      "loggedAt": "2026-12-07",
+      "rating": null,
+      "text": "- 米ヒルトン 雅叙園 開業\n  - 婚姻数は減少傾向にあるため国内のブライダル業界は不利だが、ここでも 外国人客 を獲得する戦略がある\n  - マリンタワーのブライダル事業\n- [トレたま] 反射材 + QRコード でドローンが救助者を見つける仕組み（光トライオード）",
+      "episode": null,
+      "episodeEnd": null,
+      "subtitle": "為替介入は?日米財務相会談▼好調!日本の腕時計",
+      "program": {
+        "channel": "テレビ東京",
+        "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202612/14132_202612032200.html",
+        "end": "23:28",
+        "title": "WBS",
+        "start": "22:30",
+        "source": "tvtokyo",
+        "date": "2026-12-03"
+      }
     }
   ]
 }
