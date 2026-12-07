@@ -396,6 +396,25 @@
         "date": "2026-12-03",
         "start": "21:00"
       }
+    },
+    {
+      "id": "mxdcb9q3bl3l",
+      "author": "minto",
+      "loggedAt": "2026-12-07",
+      "rating": null,
+      "text": "- トラック運転手への転職倍増 トラック物流 どう維持？\n  - トラック運転手にとっては 物流2024年問題が（時間外労働規制が厳格化）\n  - タクシー運転手にとっては 配車アプリの普及によってコミュニケーションが以前ほど要らなくなった",
+      "episode": null,
+      "episodeEnd": null,
+      "subtitle": "米国株23時間取引スタート!「眠らない市場」の行方",
+      "program": {
+        "url": "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/202612/22663_202612072100.html",
+        "source": "bstvtokyo",
+        "title": "視る日経!ニュースNEXT",
+        "date": "2026-12-07",
+        "start": "21:00",
+        "channel": "BSテレ東",
+        "end": "22:00"
+      }
     }
   ]
 }
