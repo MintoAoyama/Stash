@@ -37,6 +37,25 @@
         "date": "2026-11-17",
         "url": "https://s.mxtv.jp/bangumi/program.html?date=20261117&ch=1&hm=2057"
       }
+    },
+    {
+      "id": "mxepfr9y4g0m",
+      "author": "minto",
+      "loggedAt": "2026-12-08",
+      "rating": null,
+      "text": "- ゲストが来るまでの話が長い。それがいいところなんだけど。ゲストが来てからもその話が続くのがいい\n- もはや青木もせいやもブレイクしてしまっているのが本当に面白い。このままレギュラーが続いて欲しいけどそれも叶わないかもしれない",
+      "episode": null,
+      "episodeEnd": null,
+      "subtitle": "EBiDANからの刺客・SEIYAが襲来!",
+      "program": {
+        "end": "21:25",
+        "channel": "TOKYO MX",
+        "date": "2026-12-08",
+        "source": "mx",
+        "url": "https://s.mxtv.jp/bangumi/program.html?date=20261208&ch=1&hm=2057",
+        "start": "20:57",
+        "title": "野田クリの野望~ゲーム天下統一への道~"
+      }
     }
   ]
 }
