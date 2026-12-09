@@ -1,0 +1,44 @@
+{
+  "id": "mxg5wtzojwd2",
+  "type": "tv",
+  "title": "あさイチ",
+  "path": "",
+  "tags": [],
+  "status": "",
+  "platform": "",
+  "year": null,
+  "creators": [],
+  "coverUrl": "",
+  "externalIds": {},
+  "season": "",
+  "episodeCount": null,
+  "channel": "NHK総合",
+  "airtime": "水曜 08:15〜09:55",
+  "officialUrl": "https://www.web.nhk/tv/an/asaichi/pl/series-tep-KV93JMQRY8",
+  "genres": [
+    "22",
+    "23",
+    "80"
+  ],
+  "logs": [
+    {
+      "id": "mxg5wtzoe2sm",
+      "author": "minto",
+      "loggedAt": "2026-12-09",
+      "rating": null,
+      "text": "",
+      "episode": null,
+      "episodeEnd": null,
+      "subtitle": "懐かしい!ときめく!少女まんがの世界",
+      "program": {
+        "date": "2026-12-09",
+        "channel": "NHK総合",
+        "url": "https://www.web.nhk/tv/an/asaichi/pl/series-tep-KV93JMQRY8/ep/JH6XCG1KXV",
+        "end": "09:55",
+        "start": "08:15",
+        "source": "nhk",
+        "title": "あさイチ"
+      }
+    }
+  ]
+}

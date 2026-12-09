@@ -170,6 +170,25 @@
         "end": "19:00",
         "title": "首都圏ネットワーク"
       }
+    },
+    {
+      "id": "mxg507m7m4qg",
+      "author": "minto",
+      "loggedAt": "2026-12-09",
+      "rating": null,
+      "text": "- 自転車の割り込みなどで 都営バス 急ブレーキ増加\n- 都心 中古マンション 価格下落\n  - 「ワニの口」… 売り出し単価と成約単価の差が開いた状態",
+      "episode": null,
+      "episodeEnd": null,
+      "subtitle": "中古マンション価格下落の背景は?",
+      "program": {
+        "url": "https://www.web.nhk/tv/an/shutoken-net/pl/series-tep-W4YK5R39QR/ep/K6PZKCTFAM",
+        "start": "18:10",
+        "end": "19:00",
+        "title": "首都圏ネットワーク",
+        "source": "nhk",
+        "channel": "NHK総合",
+        "date": "2026-12-09"
+      }
     }
   ]
 }

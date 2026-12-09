@@ -132,6 +132,25 @@
         "channel": "日本テレビ",
         "url": "https://www.ntv.co.jp/program/detail/?programid=20262CE8"
       }
+    },
+    {
+      "id": "mxg51rv3ai4b",
+      "author": "minto",
+      "loggedAt": "2026-12-09",
+      "rating": null,
+      "text": "- 急に歌うよ\n- この踊り、ナージャのそれを彷彿とさせるな…",
+      "episode": 23,
+      "episodeEnd": null,
+      "subtitle": "アルザワの踊り子",
+      "program": {
+        "date": "2026-12-09",
+        "url": "https://www.ntv.co.jp/program/detail/?programid=20262DBF",
+        "channel": "日本テレビ",
+        "end": "02:05",
+        "source": "ntv",
+        "start": "01:35",
+        "title": "天は赤い河のほとり AnichU"
+      }
     }
   ]
 }
