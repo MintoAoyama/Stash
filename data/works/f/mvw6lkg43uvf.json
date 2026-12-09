@@ -56,6 +56,25 @@
         "channel": "TBS",
         "end": "02:06"
       }
+    },
+    {
+      "id": "mxg4c22xvyjp",
+      "author": "minto",
+      "loggedAt": "2026-12-09",
+      "rating": null,
+      "text": "- 北海道のアンテナショップなどで買い物\n- 刀削麺の麺を切る作業体験\n- 楽しそうで何より",
+      "episode": null,
+      "episodeEnd": null,
+      "subtitle": "",
+      "program": {
+        "start": "00:56",
+        "title": "アッコとジャンボ",
+        "end": "01:26",
+        "date": "2026-12-09",
+        "channel": "TBS",
+        "source": "tbs",
+        "url": "https://www.tbs.co.jp/tv/20261208_C895.html"
+      }
     }
   ]
 }
