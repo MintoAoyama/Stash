@@ -360,6 +360,25 @@
         "source": "fuji",
         "date": "2026-12-07"
       }
+    },
+    {
+      "id": "mxfmgtkdq5r9",
+      "author": "minto",
+      "loggedAt": "2026-12-09",
+      "rating": null,
+      "text": "- 年末特番の様相だったというか、実際年末なので年末特番みたいなものなんだけど、昼にこれだけ豪華にできたのは良かった",
+      "episode": null,
+      "episodeEnd": null,
+      "subtitle": "◆放送1000回記念!レギュラーメンバーが大集合で曜日対抗バトルSP!",
+      "program": {
+        "channel": "フジテレビ",
+        "start": "11:47",
+        "title": "ぽかぽか",
+        "url": "https://www.fujitv.co.jp/pokapoka/index.html",
+        "end": "13:50",
+        "date": "2026-11-30",
+        "source": "fuji"
+      }
     }
   ]
 }
