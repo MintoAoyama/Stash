@@ -132,6 +132,25 @@
         "channel": "テレビ朝日",
         "source": "tvasahi"
       }
+    },
+    {
+      "id": "mxhmrepf5b7g",
+      "author": "minto",
+      "loggedAt": "2026-12-10",
+      "rating": null,
+      "text": "",
+      "episode": 8,
+      "episodeEnd": null,
+      "subtitle": "最終章～“御意”外科医が登場！消えた15分間の監視カメラ",
+      "program": {
+        "url": "https://www.tv-asahi.co.jp/pr/contents/20261210_02576.html",
+        "source": "tvasahi",
+        "end": "21:54",
+        "title": "アナログナース 〜デジタルってなんなんだよ!?〜",
+        "start": "21:00",
+        "date": "2026-12-10",
+        "channel": "テレビ朝日"
+      }
     }
   ]
 }
