@@ -35,6 +35,44 @@
         "title": "川島・山内のマンガ沼★マンガ思い出調査~山内編~",
         "start": "02:05"
       }
+    },
+    {
+      "id": "mxi5r292o6mz",
+      "author": "minto",
+      "loggedAt": "2026-12-09",
+      "rating": null,
+      "text": "- 怨み屋本舗 栗原正尚 ゲスト\n- 手塚賞で尾田栄一郎と同期なのは知らなかった\n- 一つのシリーズで100巻以上連載しているのはすごい\n- 死ぬキャラをクジで決めてメインキャラを殺す",
+      "episode": null,
+      "episodeEnd": null,
+      "subtitle": "マンガ家ガチアンケート前編",
+      "program": {
+        "date": "2026-12-04",
+        "end": "02:35",
+        "title": "川島・山内のマンガ沼",
+        "source": "ntv",
+        "start": "02:05",
+        "channel": "日本テレビ",
+        "url": "https://www.ntv.co.jp/program/detail/?programid=20262D26"
+      }
+    },
+    {
+      "id": "mxi5v93max05",
+      "author": "minto",
+      "loggedAt": "2026-12-11",
+      "rating": null,
+      "text": "- 怨み屋本舗 栗原正尚 ゲスト\n- 連載5本当時のスケジュールが 仕事・睡眠 で \"パックマン\"\n- 仕事の後のプール1時間平泳ぎは肩甲骨に良いよな…\n- 仕事場訪問\n  - 液タブやはりデカい",
+      "episode": null,
+      "episodeEnd": null,
+      "subtitle": "マンガ家ガチアンケート後編",
+      "program": {
+        "url": "https://www.ntv.co.jp/program/detail/?programid=20262DFD",
+        "end": "02:35",
+        "title": "川島・山内のマンガ沼",
+        "start": "02:05",
+        "date": "2026-12-11",
+        "source": "ntv",
+        "channel": "日本テレビ"
+      }
     }
   ]
 }
