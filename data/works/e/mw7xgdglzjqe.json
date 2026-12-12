@@ -75,6 +75,25 @@
         "date": "2026-11-21",
         "source": "mx"
       }
+    },
+    {
+      "id": "mxk5qzgaarrq",
+      "author": "minto",
+      "loggedAt": "2026-12-12",
+      "rating": null,
+      "text": "- 考えてみればこの家バーベキューしすぎだろ\n- 家でもアウトドアやって出かけたり活動していることが多い",
+      "episode": 22,
+      "episodeEnd": null,
+      "subtitle": "波立つ恋の嵐",
+      "program": {
+        "url": "https://s.mxtv.jp/bangumi/program.html?date=20261205&ch=1&hm=0000",
+        "source": "mx",
+        "end": "00:30",
+        "date": "2026-12-05",
+        "channel": "TOKYO MX",
+        "start": "00:00",
+        "title": "うちの弟どもがすみません"
+      }
     }
   ]
 }
