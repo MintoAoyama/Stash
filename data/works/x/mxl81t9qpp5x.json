@@ -15,7 +15,11 @@
   "channel": "NHK BS4K",
   "airtime": "月曜 22:35〜23:35",
   "officialUrl": "https://www.web.nhk/tv/an/fudoki/pl/series-tep-X8R36PYLX3",
-  "genres": [],
+  "genres": [
+    "81",
+    "84",
+    "A0"
+  ],
   "logs": [
     {
       "id": "mxl81t9qcnf2",
