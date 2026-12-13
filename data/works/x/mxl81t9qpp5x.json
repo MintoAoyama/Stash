@@ -1,0 +1,40 @@
+{
+  "id": "mxl81t9qpp5x",
+  "type": "tv",
+  "title": "新日本風土記",
+  "path": "",
+  "tags": [],
+  "status": "",
+  "platform": "",
+  "year": null,
+  "creators": [],
+  "coverUrl": "",
+  "externalIds": {},
+  "season": "2026-autumn",
+  "episodeCount": null,
+  "channel": "NHK BS4K",
+  "airtime": "月曜 22:35〜23:35",
+  "officialUrl": "https://www.web.nhk/tv/an/fudoki/pl/series-tep-X8R36PYLX3",
+  "genres": [],
+  "logs": [
+    {
+      "id": "mxl81t9qcnf2",
+      "author": "minto",
+      "loggedAt": "2026-12-13",
+      "rating": null,
+      "text": "",
+      "episode": null,
+      "episodeEnd": null,
+      "subtitle": "「横須賀 マイ・ホームタウン」",
+      "program": {
+        "channel": "NHK BS4K",
+        "start": "22:35",
+        "source": "nhk",
+        "date": "2026-12-07",
+        "url": "https://www.web.nhk/tv/an/fudoki/pl/series-tep-X8R36PYLX3/ep/7668XMVMM3",
+        "title": "新日本風土記",
+        "end": "23:35"
+      }
+    }
+  ]
+}

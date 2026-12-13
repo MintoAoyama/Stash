@@ -1,0 +1,44 @@
+{
+  "id": "mxl82cdphtjb",
+  "type": "tv",
+  "title": "ETV特集",
+  "path": "",
+  "tags": [],
+  "status": "",
+  "platform": "",
+  "year": null,
+  "creators": [],
+  "coverUrl": "",
+  "externalIds": {},
+  "season": "2026-autumn",
+  "episodeCount": null,
+  "channel": "NHK Eテレ",
+  "airtime": "土曜 23:00〜00:00",
+  "officialUrl": "https://www.web.nhk/tv/an/etv21c/pl/series-tep-M2ZWLQ6RQP",
+  "genres": [
+    "87",
+    "80",
+    "85"
+  ],
+  "logs": [
+    {
+      "id": "mxl82cdpkzj4",
+      "author": "minto",
+      "loggedAt": "2026-12-13",
+      "rating": null,
+      "text": "",
+      "episode": null,
+      "episodeEnd": null,
+      "subtitle": "1971年のウルトラマン ポスト万博時代の怪獣たち",
+      "program": {
+        "date": "2026-12-12",
+        "end": "00:00",
+        "url": "https://www.web.nhk/tv/an/etv21c/pl/series-tep-M2ZWLQ6RQP/ep/6GVX7839JP",
+        "title": "ETV特集",
+        "channel": "NHK Eテレ",
+        "source": "nhk",
+        "start": "23:00"
+      }
+    }
+  ]
+}
