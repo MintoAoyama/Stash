@@ -1,0 +1,44 @@
+{
+  "id": "mxlasjke37qz",
+  "type": "tv",
+  "title": "どーも、NHK",
+  "path": "",
+  "tags": [],
+  "status": "",
+  "platform": "",
+  "year": null,
+  "creators": [],
+  "coverUrl": "",
+  "externalIds": {},
+  "season": "2026-autumn",
+  "episodeCount": null,
+  "channel": "NHK総合",
+  "airtime": "日曜 10:35〜11:00",
+  "officialUrl": "https://www.web.nhk/tv/an/domonhk/pl/series-tep-5LZJ7M6JJK",
+  "genres": [
+    "27",
+    "22",
+    "2F"
+  ],
+  "logs": [
+    {
+      "id": "mxlasjkeh3cd",
+      "author": "minto",
+      "loggedAt": "2026-12-13",
+      "rating": null,
+      "text": "- 衣装決め\n  - 匿名性を大事にしているため、（取材時に）着ている衣装に似せずに雰囲気を衣装でどう出すかを擦り合わせていく\n  - 絵画に通じる話だ\n- 1人のテクニカルディレクターが調整するカット割の話とか\n  - 7時間かけて29分のカット割を完成させる\n  - まあオリジナルのインタビュー映像があるんだろうからそうなるよな（操演の撮影に対して「たまたまその場でズームしてるわけではない」）",
+      "episode": null,
+      "episodeEnd": null,
+      "subtitle": "ねほりんぱほりん制作の舞台裏▽日本賞▽カンニング竹山",
+      "program": {
+        "channel": "NHK総合",
+        "source": "nhk",
+        "url": "https://www.web.nhk/tv/an/domonhk/pl/series-tep-5LZJ7M6JJK/ep/LKESSEYY61",
+        "start": "10:35",
+        "title": "どーも、NHK",
+        "date": "2026-12-13",
+        "end": "11:00"
+      }
+    }
+  ]
+}
