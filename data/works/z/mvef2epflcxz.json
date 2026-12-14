@@ -205,6 +205,44 @@
         "url": "https://s.mxtv.jp/bangumi/program.html?date=20261130&ch=1&hm=0000",
         "start": "00:00"
       }
+    },
+    {
+      "id": "mxmfudwjvqgf",
+      "author": "minto",
+      "loggedAt": "2026-12-12",
+      "rating": null,
+      "text": "- ガーヤの双子の姉ゼーナ、急に来るの面白い\n  - 声も斉藤貴美子と小宮和枝で別なのが細かい",
+      "episode": 10,
+      "episodeEnd": null,
+      "subtitle": "灰鳥一族",
+      "program": {
+        "url": "https://s.mxtv.jp/bangumi/program.html?date=20261207&ch=1&hm=0000",
+        "start": "00:00",
+        "channel": "TOKYO MX",
+        "end": "00:30",
+        "source": "mx",
+        "date": "2026-12-07",
+        "title": "彼方から"
+      }
+    },
+    {
+      "id": "mxmfuqxoijf7",
+      "author": "minto",
+      "loggedAt": "2026-12-14",
+      "rating": null,
+      "text": "",
+      "episode": 11,
+      "episodeEnd": null,
+      "subtitle": "苦悩",
+      "program": {
+        "url": "https://s.mxtv.jp/bangumi/program.html?date=20261214&ch=1&hm=0000",
+        "start": "00:00",
+        "source": "mx",
+        "end": "00:30",
+        "channel": "TOKYO MX",
+        "title": "彼方から",
+        "date": "2026-12-14"
+      }
     }
   ]
 }

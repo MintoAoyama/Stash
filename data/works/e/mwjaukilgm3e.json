@@ -38,6 +38,44 @@
         "date": "2026-11-15",
         "url": "https://www.tbs.co.jp/tv/20261115_C573.html"
       }
+    },
+    {
+      "id": "mxmg0lt2ym0b",
+      "author": "minto",
+      "loggedAt": "2026-11-21",
+      "rating": null,
+      "text": "",
+      "episode": null,
+      "episodeEnd": null,
+      "subtitle": "海老澤元宏/医師▽食物アレルギーの子どもたちを救う最強医療チーム",
+      "program": {
+        "channel": "TBS",
+        "source": "tbs",
+        "title": "情熱大陸",
+        "end": "23:30",
+        "start": "23:00",
+        "date": "2026-11-15",
+        "url": "https://www.tbs.co.jp/tv/20261115_C573.html"
+      }
+    },
+    {
+      "id": "mxmfzib3o8n5",
+      "author": "minto",
+      "loggedAt": "2026-12-14",
+      "rating": null,
+      "text": "",
+      "episode": null,
+      "episodeEnd": null,
+      "subtitle": "江原宗平/脊椎外科医▽曲がった背骨をまっすぐに...心と人生を変える手術",
+      "program": {
+        "url": "https://www.tbs.co.jp/tv/20261206_C853.html",
+        "source": "tbs",
+        "title": "情熱大陸",
+        "date": "2026-12-06",
+        "end": "23:30",
+        "start": "23:00",
+        "channel": "TBS"
+      }
     }
   ]
 }
