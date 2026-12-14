@@ -63,18 +63,18 @@
       "author": "minto",
       "loggedAt": "2026-12-14",
       "rating": null,
-      "text": "",
+      "text": "- 凄まじい回だった\n- 震えるような手術シーンに文字通りの \"粉骨砕身\" 。取材も入った患者が回復後に助手に就くなど、下手なドラマよりドラマだった",
       "episode": null,
       "episodeEnd": null,
       "subtitle": "江原宗平/脊椎外科医▽曲がった背骨をまっすぐに...心と人生を変える手術",
       "program": {
-        "url": "https://www.tbs.co.jp/tv/20261206_C853.html",
-        "source": "tbs",
-        "title": "情熱大陸",
-        "date": "2026-12-06",
         "end": "23:30",
+        "date": "2026-12-06",
         "start": "23:00",
-        "channel": "TBS"
+        "title": "情熱大陸",
+        "channel": "TBS",
+        "source": "tbs",
+        "url": "https://www.tbs.co.jp/tv/20261206_C853.html"
       }
     }
   ]
