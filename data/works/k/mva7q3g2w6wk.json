@@ -645,6 +645,25 @@
         "channel": "テレビ東京",
         "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202612/14132_202612112300.html"
       }
+    },
+    {
+      "id": "mxnvwgwzswd7",
+      "author": "minto",
+      "loggedAt": "2026-12-15",
+      "rating": null,
+      "text": "- NEC AI社員しかいない部署 業務効率化の成果は\n  - NECのコーポレートAI・Workforce部門 … 人が働く部署から自動化したい業務を受注し、AI社員を生成・業務遂行\n  - オーダーが増えるごとにAI社員が増えるので8月時点では17体だったものが237体に",
+      "episode": null,
+      "episodeEnd": null,
+      "subtitle": "新型スカイライン発表▼G20サミットで高市総理は▼AIは人の仕事を奪うか",
+      "program": {
+        "date": "2026-12-14",
+        "start": "22:00",
+        "source": "tvtokyo",
+        "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202612/14132_202612142200.html",
+        "end": "22:58",
+        "title": "WBS",
+        "channel": "テレビ東京"
+      }
     }
   ]
 }
