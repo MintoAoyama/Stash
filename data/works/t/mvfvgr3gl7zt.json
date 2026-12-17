@@ -415,6 +415,25 @@
         "channel": "BSテレ東",
         "end": "22:00"
       }
+    },
+    {
+      "id": "mxqpmp1qq2um",
+      "author": "minto",
+      "loggedAt": "2026-12-17",
+      "rating": null,
+      "text": "- コンビニ超える施設数 \"マッサージ業\" 競争激化\n  - 保険適用外の自費メニューを充実\n  - 1日5回などブログ投稿を積極的に行う\n  - 完全にリラクゼーションだ。すごい\n  - 競争激化で大変そうだが需要拡大できているのはすごい",
+      "episode": null,
+      "episodeEnd": null,
+      "subtitle": "米中首脳会談...融和の裏で激化するAI規制・貿易戦争",
+      "program": {
+        "url": "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/202612/22663_202612162100.html",
+        "source": "bstvtokyo",
+        "end": "22:00",
+        "channel": "BSテレ東",
+        "start": "21:00",
+        "date": "2026-12-16",
+        "title": "視る日経!ニュースNEXT"
+      }
     }
   ]
 }
