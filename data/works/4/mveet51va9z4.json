@@ -227,6 +227,25 @@
         "channel": "テレビ東京",
         "title": "Newsモーニングサテライト"
       }
+    },
+    {
+      "id": "mxxx8ns88xvc",
+      "author": "minto",
+      "loggedAt": "2026-12-22",
+      "rating": null,
+      "text": "- 対向車が眩しくないハイビーム 小糸製作所\n  - [小糸製作所、高精細ADB搭載ヘッドランプ量産開始 | ニュース | Koito [小糸製作所]](https://www.koito.co.jp/news/2026/05/19/004590.html)\n  - 「ADBは、車載カメラやセンサで前方の車両などを検知し、ハイビームの照射範囲を自動制御する先進安全技術」\n\n",
+      "episode": null,
+      "episodeEnd": null,
+      "subtitle": "日銀12月会合 3つのポイント",
+      "program": {
+        "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202612/14445_202612220545.html",
+        "title": "Newsモーニングサテライト",
+        "channel": "テレビ東京",
+        "end": "07:05",
+        "date": "2026-12-22",
+        "source": "tvtokyo",
+        "start": "05:45"
+      }
     }
   ]
 }

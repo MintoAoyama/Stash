@@ -664,6 +664,25 @@
         "title": "WBS",
         "channel": "テレビ東京"
       }
+    },
+    {
+      "id": "mxxx9qma0671",
+      "author": "minto",
+      "loggedAt": "2026-12-22",
+      "rating": null,
+      "text": "- 23区中古マンション 下落局面 6ヶ月連続\n  - 投機による高騰の反動\n  - 神奈川・埼玉・千葉は高騰の影響がなかったので基本は上昇傾向が続く",
+      "episode": null,
+      "episodeEnd": null,
+      "subtitle": "都心マンション下落局面▼多死社会で相続ビジネス拡大",
+      "program": {
+        "start": "22:00",
+        "source": "tvtokyo",
+        "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202612/14132_202612212200.html",
+        "date": "2026-12-21",
+        "title": "WBS",
+        "channel": "テレビ東京",
+        "end": "22:58"
+      }
     }
   ]
 }
