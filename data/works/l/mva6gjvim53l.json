@@ -303,6 +303,25 @@
         "start": "07:05",
         "channel": "BSテレ東"
       }
+    },
+    {
+      "id": "mxzcto472m5z",
+      "author": "minto",
+      "loggedAt": "2026-12-23",
+      "rating": null,
+      "text": "",
+      "episode": null,
+      "episodeEnd": null,
+      "subtitle": "AIブームで地球は「水破産」になるか/ゲイツ氏が語るAIの脅威",
+      "program": {
+        "start": "07:05",
+        "date": "2026-12-23",
+        "url": "https://www.bs-tvtokyo.co.jp/mplusft/backnumber/202612/23593_202612230705.html",
+        "source": "bstvtokyo",
+        "channel": "BSテレ東",
+        "end": "08:00",
+        "title": "モープラFT"
+      }
     }
   ]
 }
