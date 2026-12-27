@@ -1,0 +1,42 @@
+{
+  "id": "my5ar4xqwkcz",
+  "type": "tv",
+  "title": "今江大地のラーメンTimeオーバー",
+  "path": "",
+  "tags": [],
+  "status": "",
+  "platform": "",
+  "year": null,
+  "creators": [],
+  "coverUrl": "",
+  "externalIds": {},
+  "season": "2026-autumn",
+  "episodeCount": null,
+  "channel": "TOKYO MX",
+  "airtime": "日曜 10:30〜11:00",
+  "officialUrl": "",
+  "genres": [
+    "25"
+  ],
+  "logs": [
+    {
+      "id": "my5ar4xq2yaf",
+      "author": "minto",
+      "loggedAt": "2026-12-27",
+      "rating": null,
+      "text": "- 全国のローカルテレビ局とRチャンネルが協力する番組、とのこと",
+      "episode": null,
+      "episodeEnd": null,
+      "subtitle": "今江大地×NONSTYLE井上×カンニング竹山",
+      "program": {
+        "end": "11:00",
+        "date": "2026-12-27",
+        "source": "mx",
+        "title": "今江大地のラーメンTimeオーバー",
+        "start": "10:30",
+        "url": "https://s.mxtv.jp/bangumi/program.html?date=20261227&ch=1&hm=1030",
+        "channel": "TOKYO MX"
+      }
+    }
+  ]
+}
