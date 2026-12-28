@@ -54,6 +54,24 @@
         "source": "tvk",
         "end": "23:00"
       }
+    },
+    {
+      "id": "my6g5gwf02c1",
+      "author": "minto",
+      "loggedAt": "2026-12-28",
+      "rating": null,
+      "text": "- 月イチ放送の3回目\n- くるまていらいふ カーオーナーミーティング",
+      "episode": null,
+      "episodeEnd": null,
+      "subtitle": "",
+      "program": {
+        "channel": "tvk",
+        "end": "23:00",
+        "title": "クルマの沼",
+        "date": "2026-12-27",
+        "start": "22:30",
+        "source": "tvk"
+      }
     }
   ]
 }
