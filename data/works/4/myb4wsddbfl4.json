@@ -1,0 +1,101 @@
+{
+  "id": "myb4wsddbfl4",
+  "type": "tv",
+  "title": "ドキュメント72時間",
+  "path": "",
+  "tags": [],
+  "status": "",
+  "platform": "",
+  "year": null,
+  "creators": [],
+  "coverUrl": "",
+  "externalIds": {},
+  "season": "2026-autumn",
+  "episodeCount": null,
+  "channel": "NHK総合",
+  "airtime": "水曜 12:15〜13:00",
+  "officialUrl": "https://www.web.nhk/tv/an/72hours/pl/series-tep-W3W8WRN8M3",
+  "genres": [
+    "80",
+    "81",
+    "22"
+  ],
+  "logs": [
+    {
+      "id": "myb4wsdd8w6o",
+      "author": "minto",
+      "loggedAt": "2026-12-30",
+      "rating": null,
+      "text": "",
+      "episode": null,
+      "episodeEnd": null,
+      "subtitle": "年末スペシャル2026 視聴者投票10位",
+      "program": {
+        "url": "https://www.web.nhk/tv/an/72hours/pl/series-tep-W3W8WRN8M3/ep/XWQYI5L3D2",
+        "channel": "NHK総合",
+        "date": "2026-12-30",
+        "title": "ドキュメント72時間",
+        "start": "12:15",
+        "end": "13:00",
+        "source": "nhk"
+      }
+    },
+    {
+      "id": "myb4xovpov54",
+      "author": "minto",
+      "loggedAt": "2026-12-30",
+      "rating": null,
+      "text": "",
+      "episode": null,
+      "episodeEnd": null,
+      "subtitle": "年末スペシャル2026 視聴者投票9位〜7位",
+      "program": {
+        "source": "nhk",
+        "date": "2026-12-30",
+        "url": "https://www.web.nhk/tv/an/72hours/pl/series-tep-W3W8WRN8M3/ep/77BNPW7KRT",
+        "title": "ドキュメント72時間",
+        "channel": "NHK総合",
+        "start": "13:05",
+        "end": "15:00"
+      }
+    },
+    {
+      "id": "myb4y4mgg8zn",
+      "author": "minto",
+      "loggedAt": "2026-12-30",
+      "rating": null,
+      "text": "",
+      "episode": null,
+      "episodeEnd": null,
+      "subtitle": "年末スペシャル2026 視聴者投票6位〜3位",
+      "program": {
+        "url": "https://www.web.nhk/tv/an/72hours/pl/series-tep-W3W8WRN8M3/ep/GQNW9L9DIQ",
+        "date": "2026-12-30",
+        "start": "15:05",
+        "source": "nhk",
+        "end": "18:00",
+        "channel": "NHK総合",
+        "title": "ドキュメント72時間"
+      }
+    },
+    {
+      "id": "myb4yjlcajyb",
+      "author": "minto",
+      "loggedAt": "2026-12-31",
+      "rating": null,
+      "text": "",
+      "episode": null,
+      "episodeEnd": null,
+      "subtitle": "年末スペシャル2026 視聴者投票2位",
+      "program": {
+        "title": "ドキュメント72時間",
+        "end": "18:50",
+        "url": "https://www.web.nhk/tv/an/72hours/pl/series-tep-W3W8WRN8M3/ep/SXPQU5W4CU",
+        "channel": "NHK総合",
+        "source": "nhk",
+        "start": "18:05",
+        "date": "2026-12-30"
+      }
+    }
+  ]
+}

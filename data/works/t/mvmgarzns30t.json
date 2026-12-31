@@ -398,6 +398,25 @@
         "start": "11:47",
         "source": "fuji"
       }
+    },
+    {
+      "id": "myb4vfp3vc4b",
+      "author": "minto",
+      "loggedAt": "2026-12-30",
+      "rating": null,
+      "text": "",
+      "episode": null,
+      "episodeEnd": null,
+      "subtitle": "投扇興トーナメント2026冬▽連覇を狙う柳葉敏郎!豪華ゲストが参戦",
+      "program": {
+        "url": "https://www.fujitv.co.jp/pokapoka/index.html",
+        "date": "2026-12-25",
+        "start": "11:47",
+        "channel": "フジテレビ",
+        "source": "fuji",
+        "end": "13:50",
+        "title": "ぽかぽか"
+      }
     }
   ]
 }

@@ -1,0 +1,44 @@
+{
+  "id": "myb4vtbs0onk",
+  "type": "tv",
+  "title": "犬のおしごと",
+  "path": "",
+  "tags": [],
+  "status": "",
+  "platform": "",
+  "year": null,
+  "creators": [],
+  "coverUrl": "",
+  "externalIds": {},
+  "season": "2026-autumn",
+  "episodeCount": null,
+  "channel": "NHK BS",
+  "airtime": "火曜 19:30〜21:00",
+  "officialUrl": "https://www.web.nhk/tv/pl/series-tep-47QNJX7ZNJ",
+  "genres": [
+    "A1",
+    "22",
+    "87"
+  ],
+  "logs": [
+    {
+      "id": "myb4vtbshujf",
+      "author": "minto",
+      "loggedAt": "2026-12-31",
+      "rating": null,
+      "text": "",
+      "episode": null,
+      "episodeEnd": null,
+      "subtitle": "〜アメリカ編〜",
+      "program": {
+        "title": "犬のおしごと",
+        "end": "21:00",
+        "source": "nhk",
+        "start": "19:30",
+        "channel": "NHK BS",
+        "date": "2026-12-29",
+        "url": "https://www.web.nhk/tv/pl/series-tep-47QNJX7ZNJ/ep/BQ889FGXDC"
+      }
+    }
+  ]
+}

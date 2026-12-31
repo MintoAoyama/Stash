@@ -112,6 +112,25 @@
         "date": "2026-11-10",
         "source": "tvtokyo"
       }
+    },
+    {
+      "id": "myb4w7367dhz",
+      "author": "minto",
+      "loggedAt": "2026-12-31",
+      "rating": null,
+      "text": "",
+      "episode": null,
+      "episodeEnd": null,
+      "subtitle": "ミリオン達成!なにわ男子ら豪華ゲストとデビュー記念1時間SP!",
+      "program": {
+        "end": "23:00",
+        "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202612/29224_202612302200.html",
+        "channel": "テレビ東京",
+        "date": "2026-12-30",
+        "source": "tvtokyo",
+        "start": "22:00",
+        "title": "キテレツキテル!"
+      }
     }
   ]
 }

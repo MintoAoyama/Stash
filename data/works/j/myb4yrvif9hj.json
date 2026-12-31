@@ -1,0 +1,42 @@
+{
+  "id": "myb4yrvif9hj",
+  "type": "tv",
+  "title": "ドキュメント72時間の風景",
+  "path": "",
+  "tags": [],
+  "status": "",
+  "platform": "",
+  "year": null,
+  "creators": [],
+  "coverUrl": "",
+  "externalIds": {},
+  "season": "2026-autumn",
+  "episodeCount": null,
+  "channel": "NHK総合",
+  "airtime": "水曜 03:03〜03:33",
+  "officialUrl": "https://www.web.nhk/tv/pl/series-tep-YVPPL6W2J6",
+  "genres": [
+    "80"
+  ],
+  "logs": [
+    {
+      "id": "myb4yrvi31kp",
+      "author": "minto",
+      "loggedAt": "2026-12-31",
+      "rating": null,
+      "text": "",
+      "episode": null,
+      "episodeEnd": null,
+      "subtitle": "癒やしの旅",
+      "program": {
+        "title": "ドキュメント72時間の風景",
+        "channel": "NHK総合",
+        "start": "03:03",
+        "url": "https://www.web.nhk/tv/pl/series-tep-YVPPL6W2J6/ep/ZVN721LP86",
+        "date": "2026-12-30",
+        "source": "nhk",
+        "end": "03:33"
+      }
+    }
+  ]
+}
